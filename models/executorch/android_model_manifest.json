@@ -1,0 +1,139 @@
+{
+  "engine": "ExecuTorch_XNNPACK",
+  "backbone": {
+    "pte": "armagri_backbone.pte",
+    "fallback_pt": "armagri_backbone.pt",
+    "input_shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "embedding_dim": 1280
+  },
+  "heads": [
+    {
+      "cropId": "cotton",
+      "modelPath": "heads/cotton.bin",
+      "sizeBytes": 25620,
+      "classes": [
+        "COTTON_BACTERIAL_BLIGHT",
+        "COTTON_LEAF_CURL",
+        "COTTON_GREY_MILDEW",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "crop_verifier",
+      "modelPath": "heads/crop_verifier.bin",
+      "sizeBytes": 133224,
+      "classes": [
+        "rice",
+        "wheat",
+        "maize",
+        "sorghum",
+        "pigeon_pea",
+        "groundnut",
+        "soybean",
+        "sugarcane",
+        "cotton",
+        "tomato",
+        "potato",
+        "chilli",
+        "brinjal",
+        "cauliflower",
+        "radish",
+        "bell_pepper",
+        "okra",
+        "onion",
+        "mango",
+        "banana",
+        "apple",
+        "grape",
+        "citrus",
+        "coconut",
+        "strawberry",
+        "out_of_scope"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "groundnut",
+      "modelPath": "heads/groundnut.bin",
+      "sizeBytes": 25620,
+      "classes": [
+        "GROUNDNUT_TIKKA_EARLY_SPOT",
+        "GROUNDNUT_TIKKA_LATE_SPOT",
+        "GROUNDNUT_RUST",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "maize",
+      "modelPath": "heads/maize.bin",
+      "sizeBytes": 25620,
+      "classes": [
+        "MAIZE_FALL_ARMYWORM",
+        "MAIZE_TURCICUM_LEAF_BLIGHT",
+        "MAIZE_COMMON_RUST",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "potato",
+      "modelPath": "heads/potato.bin",
+      "sizeBytes": 20496,
+      "classes": [
+        "POTATO_EARLY_BLIGHT",
+        "POTATO_LATE_BLIGHT",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "rice",
+      "modelPath": "heads/rice.bin",
+      "sizeBytes": 20496,
+      "classes": [
+        "RICE_BLAST",
+        "RICE_BROWN_SPOT",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "sugarcane",
+      "modelPath": "heads/sugarcane.bin",
+      "sizeBytes": 25620,
+      "classes": [
+        "SUGARCANE_RED_ROT",
+        "SUGARCANE_SMUT",
+        "SUGARCANE_WILT",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    },
+    {
+      "cropId": "tomato",
+      "modelPath": "heads/tomato.bin",
+      "sizeBytes": 25620,
+      "classes": [
+        "TOMATO_EARLY_BLIGHT",
+        "TOMATO_LATE_BLIGHT",
+        "TOMATO_LEAF_CURL",
+        "HEALTHY_LEAF",
+        "OUT_OF_SCOPE"
+      ],
+      "tier": "VERIFIED"
+    }
+  ]
+}

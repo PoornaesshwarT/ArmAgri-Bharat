@@ -1,0 +1,30 @@
+{
+  "cropId": "tomato",
+  "cropNameEn": "Tomato",
+  "cropNameTa": "தக்காளி",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "TOMATO_EARLY_BLIGHT",
+    "TOMATO_LATE_BLIGHT",
+    "TOMATO_LEAF_CURL",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.8226,
+  "thresholds": {
+    "minConfidence": 0.65,
+    "minMargin": 0.2,
+    "maxEntropy": 1.3
+  },
+  "sha256": "c7ce4acf980b09583b27ba6a7d8879ca899c85b2819dbaeb16055b003dbbffa4",
+  "fileSizeBytes": 25620,
+  "metrics": {
+    "tier": "VERIFIED",
+    "trainSamples": 1310,
+    "valAccuracy": 0.892,
+    "fieldAccuracy": 0.765,
+    "fieldSamples": 102
+  }
+}

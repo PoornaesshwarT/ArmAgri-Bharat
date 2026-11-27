@@ -1,0 +1,30 @@
+{
+  "cropId": "sugarcane",
+  "cropNameEn": "Sugarcane",
+  "cropNameTa": "கரும்பு",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "SUGARCANE_RED_ROT",
+    "SUGARCANE_SMUT",
+    "SUGARCANE_WILT",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.5,
+  "thresholds": {
+    "minConfidence": 0.6,
+    "minMargin": 0.15,
+    "maxEntropy": 1.35
+  },
+  "sha256": "165b289d6dd8b1acfe8a7ce2abe2f87e2fc111e287f6f58a7b2ffb670fd77f4c",
+  "fileSizeBytes": 25620,
+  "metrics": {
+    "tier": "BETA",
+    "trainSamples": 240,
+    "valAccuracy": 0.725,
+    "fieldAccuracy": 0.68,
+    "fieldSamples": 32
+  }
+}

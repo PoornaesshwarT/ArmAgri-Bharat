@@ -1,0 +1,118 @@
+{
+  "nav": {
+    "home": "Home",
+    "scan": "Scan",
+    "my_crops": "My Crops",
+    "schemes": "Schemes",
+    "help": "Help"
+  },
+  "common": {
+    "online": "Online",
+    "offline": "Offline Ready",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "retry": "Retry",
+    "skip": "Skip for now",
+    "continue": "Continue",
+    "close": "Close",
+    "loading": "Loading...",
+    "source_disclaimer": "Based on TNAU / ICAR IPM guidance"
+  },
+  "onboarding": {
+    "step1_title": "Choose Language",
+    "step1_sub": "Select the language you want to use in ArmAgri",
+    "step2_title": "Select District",
+    "step2_sub": "Helps connect you with your local Krishi Vigyan Kendra (KVK)",
+    "step3_title": "Select Your Crops",
+    "step3_sub": "Choose crops you currently cultivate in your farm",
+    "step4_title": "Offline Data Setup",
+    "step4_sub": "ArmAgri works without internet in rural fields",
+    "persist_storage": "Enable Persistent Storage",
+    "persist_desc": "Keeps diagnostic models and disease guidebooks safe from device cleanup",
+    "ai_helper": "Offline AI Explainer (Optional ~700MB)",
+    "ai_helper_desc": "Enables detailed conversational disease explanations on capable devices",
+    "start_app": "Launch ArmAgri"
+  },
+  "home": {
+    "greeting": "Farmer Assistant",
+    "tagline": "Offline Crop Disease Diagnostic & Advisory",
+    "scan_button": "Scan Leaf Now",
+    "supported_crops": "Your Cultivated Crops",
+    "recent_scans": "Recent Leaf Diagnoses",
+    "no_scans": "No scans yet. Point your camera at an affected leaf to start.",
+    "seasonal_tip_title": "Agronomic Field Notice",
+    "seasonal_tip_text": "Excessive nitrogen fertilizer during cloudy or humid conditions predisposes rice plants to blast and tomato to early blight. Maintain recommended balanced NPK."
+  },
+  "capture": {
+    "title": "Photograph Affected Leaf",
+    "take_photo": "Take Photo (Camera)",
+    "gallery_upload": "Upload from Gallery",
+    "tips_title": "For Best Diagnosis Accuracy",
+    "tip_single_leaf": "Center one single affected leaf in the frame",
+    "tip_daylight": "Shoot in bright daytime light, avoiding direct shadows",
+    "tip_steady": "Hold phone steady (15-20 cm away) to prevent blur",
+    "webcam_preview_error": "Direct camera stream not supported or denied. Please use the Take Photo button to launch your device camera.",
+    "retake": "Retake Photo"
+  },
+  "result": {
+    "diagnosis": "Field Diagnosis",
+    "severity": "Severity Level",
+    "mild": "Mild",
+    "moderate": "Moderate",
+    "severe": "Severe",
+    "today": "Action Today",
+    "this_week": "Action This Week",
+    "avoid": "What to Avoid",
+    "safety": "Safety & Pre-Harvest Interval (PHI)",
+    "listen": "Listen Advice",
+    "stop_audio": "Stop Audio",
+    "save_crop": "Save to My Crops",
+    "saved_success": "Saved to Crop History!",
+    "ask_expert": "Ask Extension Expert",
+    "show_overlay": "Show Lesion Map",
+    "hide_overlay": "Original Leaf",
+    "ai_written": "AI-written explanation",
+    "verified_template": "Verified agronomic template"
+  },
+  "refer": {
+    "title": "Diagnosis Unconfirmed — Refer to Extension Worker",
+    "sub": "To protect your crop from chemical misapplication, advice is held. A local agricultural officer should inspect the field.",
+    "reasons": "Safety Review Reasons",
+    "top_matches": "Possible Diseases (Unconfirmed — No Chemical Advice)",
+    "call_kcc": "Call Kisan Call Centre (Toll-Free 1800-180-1551)",
+    "retake_button": "Retake Clear Photo"
+  },
+  "my_crops": {
+    "title": "My Crops & Problem Guide",
+    "search_placeholder": "Search symptoms, leaf spots, wilt, pests...",
+    "supported_badge": "Supported Offline",
+    "coming_soon": "Coming Soon",
+    "request_crop": "Request this crop",
+    "requested": "Requested",
+    "crop_history": "Saved Field Scans"
+  },
+  "schemes": {
+    "title": "Government Schemes & Welfare",
+    "sub": "Direct farmer benefits from Ministry of Agriculture and Govt of Tamil Nadu",
+    "benefits": "Key Benefits",
+    "eligibility": "Eligibility Criteria",
+    "how_to_apply": "How to Apply",
+    "helpline": "Official Helpline",
+    "open_portal": "Open Official Portal"
+  },
+  "help": {
+    "title": "Help & Extension Directory",
+    "kcc_title": "Kisan Call Centre (Govt of India)",
+    "kcc_hours": "Toll-Free: 1800-180-1551 (6:00 AM - 10:00 PM Daily)",
+    "kvk_title": "District Krishi Vigyan Kendra (KVK)",
+    "ask_expert_title": "Ask an Agricultural Extension Officer",
+    "ask_expert_sub": "Submit photo and field notes. Queued offline if disconnected.",
+    "submit_case": "Submit Field Case",
+    "my_cases": "My Submitted Questions",
+    "settings": "App Settings & Device Performance",
+    "battery_saver": "Battery Saver Mode",
+    "data_sharing": "Anonymous diagnostic telemetry",
+    "device_tier": "Device Hardware Tier"
+  }
+}

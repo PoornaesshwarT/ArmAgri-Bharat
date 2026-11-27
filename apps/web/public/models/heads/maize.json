@@ -1,0 +1,30 @@
+{
+  "cropId": "maize",
+  "cropNameEn": "Maize (Corn)",
+  "cropNameTa": "மக்காச்சோளம்",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "MAIZE_FALL_ARMYWORM",
+    "MAIZE_TURCICUM_LEAF_BLIGHT",
+    "MAIZE_COMMON_RUST",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.5,
+  "thresholds": {
+    "minConfidence": 0.6,
+    "minMargin": 0.15,
+    "maxEntropy": 1.35
+  },
+  "sha256": "330c98308af4c476ced86a570ed94a98a6bd92a373fc3d9a50fa10a5ecb338e1",
+  "fileSizeBytes": 25620,
+  "metrics": {
+    "tier": "BETA",
+    "trainSamples": 195,
+    "valAccuracy": 0.718,
+    "fieldAccuracy": 0.655,
+    "fieldSamples": 26
+  }
+}

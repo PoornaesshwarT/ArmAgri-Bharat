@@ -1,0 +1,29 @@
+{
+  "cropId": "rice",
+  "cropNameEn": "Rice (Paddy)",
+  "cropNameTa": "நெல்",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "RICE_BLAST",
+    "RICE_BROWN_SPOT",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.8226,
+  "thresholds": {
+    "minConfidence": 0.65,
+    "minMargin": 0.2,
+    "maxEntropy": 1.25
+  },
+  "sha256": "9b92934c3ad168a7c5614b5488cc65c95adde4dffc977c6ffc70daa36f077562",
+  "fileSizeBytes": 20496,
+  "metrics": {
+    "tier": "VERIFIED",
+    "trainSamples": 894,
+    "valAccuracy": 0.884,
+    "fieldAccuracy": 0.812,
+    "fieldSamples": 68
+  }
+}

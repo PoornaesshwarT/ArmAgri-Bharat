@@ -1,0 +1,30 @@
+{
+  "cropId": "cotton",
+  "cropNameEn": "Cotton",
+  "cropNameTa": "பருத்தி",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "COTTON_BACTERIAL_BLIGHT",
+    "COTTON_LEAF_CURL",
+    "COTTON_GREY_MILDEW",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.5,
+  "thresholds": {
+    "minConfidence": 0.6,
+    "minMargin": 0.15,
+    "maxEntropy": 1.35
+  },
+  "sha256": "3fa3c5aa19334faaeb7a280827edc960e13a0eeedd699fe2a189a70982a3aae3",
+  "fileSizeBytes": 25620,
+  "metrics": {
+    "tier": "BETA",
+    "trainSamples": 180,
+    "valAccuracy": 0.705,
+    "fieldAccuracy": 0.64,
+    "fieldSamples": 25
+  }
+}

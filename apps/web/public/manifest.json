@@ -1,0 +1,17 @@
+{
+  "short_name": "ArmAgri",
+  "name": "ArmAgri - பயிர் நல மருத்துவர்",
+  "icons": [
+    {
+      "src": "/leaf.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#166534",
+  "theme_color": "#166534",
+  "display": "standalone",
+  "orientation": "portrait"
+}
+

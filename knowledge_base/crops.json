@@ -1,0 +1,254 @@
+{
+  "crops": [
+    {
+      "id": "rice",
+      "nameEn": "Rice (Paddy)",
+      "nameTa": "நெல்",
+      "icon": "🌾",
+      "season": "Kharif / Rabi / Navarai",
+      "category": "cereals",
+      "descriptionEn": "Primary staple cereal grown across wetlands, river deltas, and irrigated tracts.",
+      "descriptionTa": "தமிழ்நாட்டின் முதன்மை உணவு தானியப் பயிர்."
+    },
+    {
+      "id": "wheat",
+      "nameEn": "Wheat",
+      "nameTa": "கோதுமை",
+      "icon": "🌾",
+      "season": "Rabi",
+      "category": "cereals",
+      "descriptionEn": "Major rabi cereal crop cultivated in northern and central plains.",
+      "descriptionTa": "முக்கிய குளிர்கால தானியப் பயிர்."
+    },
+    {
+      "id": "maize",
+      "nameEn": "Maize (Corn)",
+      "nameTa": "மக்காச்சோளம்",
+      "icon": "🌽",
+      "season": "Kharif / Rabi",
+      "category": "cereals",
+      "descriptionEn": "Versatile cereal used for food, livestock feed, and industrial starch.",
+      "descriptionTa": "உணவு மற்றும் கால்நடை தீவனத்திற்கான தானியப் பயிர்."
+    },
+    {
+      "id": "sorghum",
+      "nameEn": "Sorghum (Jowar / Great Millet)",
+      "nameTa": "சோளம்",
+      "icon": "🌾",
+      "season": "Kharif / Rabi",
+      "category": "millets",
+      "descriptionEn": "Drought-resilient dryland grain and fodder crop cultivated in rainfed tracts.",
+      "descriptionTa": "வறட்சியைத் தாங்கி வளரும் சத்தான சிறுதானியப் பயிர்."
+    },
+    {
+      "id": "pigeon_pea",
+      "nameEn": "Pigeon Pea (Red Gram / Toor)",
+      "nameTa": "துவரை",
+      "icon": "🌱",
+      "season": "Kharif",
+      "category": "pulses",
+      "descriptionEn": "High-protein pulse crop enriching soil fertility through biological nitrogen fixation.",
+      "descriptionTa": "புரதச்சத்து நிறைந்த முக்கிய பருப்பு வகைப் பயிர்."
+    },
+    {
+      "id": "groundnut",
+      "nameEn": "Groundnut (Peanut)",
+      "nameTa": "நிலக்கடலை",
+      "icon": "🥜",
+      "season": "Kharif / Rabi",
+      "category": "oilseeds",
+      "descriptionEn": "Major oilseed and edible nut crop grown on light sandy-loam soils.",
+      "descriptionTa": "எண்ணெய் மற்றும் புரதச்சத்து நிறைந்த முக்கிய எண்ணெய் வித்துப் பயிர்."
+    },
+    {
+      "id": "soybean",
+      "nameEn": "Soybean",
+      "nameTa": "சோயாபீன்",
+      "icon": "🌱",
+      "season": "Kharif",
+      "category": "oilseeds",
+      "descriptionEn": "Vital dual-purpose oilseed and protein legume widely grown in central India.",
+      "descriptionTa": "எண்ணெய் மற்றும் அதிக புரதம் கொண்ட பயறு வகைப் பயிர்."
+    },
+    {
+      "id": "sugarcane",
+      "nameEn": "Sugarcane",
+      "nameTa": "கரும்பு",
+      "icon": "🎋",
+      "season": "Perennial / Annual",
+      "category": "commercial",
+      "descriptionEn": "Long-duration cash crop serving as the primary source of sugar and jaggery.",
+      "descriptionTa": "சர்க்கரை மற்றும் வெல்லம் தயாரிப்பில் பயன்படும் பணப்பயிர்."
+    },
+    {
+      "id": "cotton",
+      "nameEn": "Cotton",
+      "nameTa": "பருத்தி",
+      "icon": "☁️",
+      "season": "Kharif",
+      "category": "commercial",
+      "descriptionEn": "White-gold commercial fiber crop grown extensively on black cotton soils.",
+      "descriptionTa": "ஆடை தயாரிப்பில் பயன்படும் முக்கியமான பணப்பயிர்."
+    },
+    {
+      "id": "tomato",
+      "nameEn": "Tomato",
+      "nameTa": "தக்காளி",
+      "icon": "🍅",
+      "season": "Year-round",
+      "category": "vegetables",
+      "descriptionEn": "High-value Solanaceous vegetable grown across plains and hills under drip irrigation.",
+      "descriptionTa": "அன்றாட உணவில் பயன்படும் முக்கிய காய்கறிப் பயிர்."
+    },
+    {
+      "id": "potato",
+      "nameEn": "Potato",
+      "nameTa": "உருளைக்கிழங்கு",
+      "icon": "🥔",
+      "season": "Rabi / Hills",
+      "category": "vegetables",
+      "descriptionEn": "Starchy tuber crop cultivated in plains during winter and hill stations during summer.",
+      "descriptionTa": "மாவுச்சத்து நிறைந்த கிழங்கு வகைக் காய்கறிப் பயிர்."
+    },
+    {
+      "id": "chilli",
+      "nameEn": "Chilli (Hot Pepper)",
+      "nameTa": "மிளகாய்",
+      "icon": "🌶️",
+      "season": "Year-round",
+      "category": "vegetables",
+      "descriptionEn": "Pungent spice and vegetable crop cultivated for green chillies and dry red pods.",
+      "descriptionTa": "காரத்தன்மையும் வணிக மதிப்பும் கொண்ட காய்கறிப் பயிர்."
+    },
+    {
+      "id": "brinjal",
+      "nameEn": "Brinjal (Eggplant / Aubergine)",
+      "nameTa": "கத்தரி",
+      "icon": "🍆",
+      "season": "Year-round",
+      "category": "vegetables",
+      "descriptionEn": "Widely grown indigenous vegetable cultivated throughout Tamil Nadu and South Asia.",
+      "descriptionTa": "பாரம்பரியமாக அதிகம் சாகுபடி செய்யப்படும் காய்கறிப் பயிர்."
+    },
+    {
+      "id": "cauliflower",
+      "nameEn": "Cauliflower",
+      "nameTa": "காலிஃபிளவர்",
+      "icon": "🥦",
+      "season": "Winter / Hills",
+      "category": "vegetables",
+      "descriptionEn": "Cole vegetable crop harvested for its tender, compact white curd.",
+      "descriptionTa": "குளிர்காலம் மற்றும் மலைப்பகுதிகளில் சாகுபடி செய்யப்படும் காய்கறி."
+    },
+    {
+      "id": "radish",
+      "nameEn": "Radish",
+      "nameTa": "முள்ளங்கி",
+      "icon": "🥕",
+      "season": "Winter / Year-round",
+      "category": "vegetables",
+      "descriptionEn": "Fast-growing root vegetable ready for harvest in 30-45 days.",
+      "descriptionTa": "குறைந்த காலத்தில் அறுவடைக்கு வரும் கிழங்கு காய்கறி."
+    },
+    {
+      "id": "bell_pepper",
+      "nameEn": "Bell Pepper (Capsicum / Sweet Pepper)",
+      "nameTa": "குடைமிளகாய்",
+      "icon": "🫑",
+      "season": "Hills / Polyhouse",
+      "category": "vegetables",
+      "descriptionEn": "High-value protected cultivation and hill vegetable with mild sweet flavor.",
+      "descriptionTa": "பசுமைக்குடில் மற்றும் மலைப்பகுதிகளில் வளர்க்கப்படும் காய்கறி."
+    },
+    {
+      "id": "okra",
+      "nameEn": "Okra (Lady's Finger / Bhindi)",
+      "nameTa": "வெண்டை",
+      "icon": "🌱",
+      "season": "Summer / Kharif",
+      "category": "vegetables",
+      "descriptionEn": "Popular warm-season vegetable harvested for its tender, mucilaginous pods.",
+      "descriptionTa": "வெப்ப மண்டலத்தில் சிறப்பாக வளரும் காய்கறிப் பயிர்."
+    },
+    {
+      "id": "onion",
+      "nameEn": "Onion",
+      "nameTa": "வெங்காயம்",
+      "icon": "🧅",
+      "season": "Rabi / Kharif",
+      "category": "vegetables",
+      "descriptionEn": "Essential bulb crop cultivated for both small shallots (sambhar onion) and big onions.",
+      "descriptionTa": "சமையலில் தவிர்க்க முடியாத முக்கிய கிழங்கு காய்கறிப் பயிர்."
+    },
+    {
+      "id": "mango",
+      "nameEn": "Mango",
+      "nameTa": "மாங்கனி",
+      "icon": "🥭",
+      "season": "Summer",
+      "category": "fruits",
+      "descriptionEn": "National fruit of India and perennial orchard crop thriving in tropical climates.",
+      "descriptionTa": "முக்கனிகளில் முதன்மையான பழப்பயிர்."
+    },
+    {
+      "id": "banana",
+      "nameEn": "Banana",
+      "nameTa": "வாழை",
+      "icon": "🍌",
+      "season": "Perennial",
+      "category": "fruits",
+      "descriptionEn": "Year-round fruit and vegetable crop cultivated along river valleys and irrigated soils.",
+      "descriptionTa": "ஆண்டு முழுவதும் பலன் தரும் முக்கனிகளில் ஒன்று."
+    },
+    {
+      "id": "apple",
+      "nameEn": "Apple",
+      "nameTa": "ஆப்பிள்",
+      "icon": "🍎",
+      "season": "Temperate / Hills",
+      "category": "fruits",
+      "descriptionEn": "Temperate pome fruit cultivated in high-altitude zones requiring chilling hours.",
+      "descriptionTa": "குளிர்ந்த மலைப்பகுதிகளில் வளரும் பழப்பயிர்."
+    },
+    {
+      "id": "grape",
+      "nameEn": "Grape",
+      "nameTa": "திராட்சை",
+      "icon": "🍇",
+      "season": "Tropical / Subtropical",
+      "category": "fruits",
+      "descriptionEn": "Vigorous vine fruit grown on pandal/trellis systems for table and juice consumption.",
+      "descriptionTa": "பந்தல் முறையில் சாகுபடி செய்யப்படும் பழப்பயிர்."
+    },
+    {
+      "id": "citrus",
+      "nameEn": "Citrus (Acid Lime / Lemon)",
+      "nameTa": "எலுமிச்சை",
+      "icon": "🍋",
+      "season": "Year-round",
+      "category": "fruits",
+      "descriptionEn": "Acidic citrus fruit crop cultivated for vitamin C-rich juice and food processing.",
+      "descriptionTa": "வைட்டமின் சி நிறைந்த முக்கிய பழப்பயிர்."
+    },
+    {
+      "id": "coconut",
+      "nameEn": "Coconut",
+      "nameTa": "தென்னை",
+      "icon": "🥥",
+      "season": "Perennial",
+      "category": "plantation",
+      "descriptionEn": "Kalpavriksha plantation palm yielding tender water, copra, oil, and coir.",
+      "descriptionTa": "உழவர்களின் கற்பகவிருட்சமாக கருதப்படும் பணப்பயிர்."
+    },
+    {
+      "id": "strawberry",
+      "nameEn": "Strawberry",
+      "nameTa": "ஸ்ட்ராபெர்ரி",
+      "icon": "🍓",
+      "season": "Winter / Hills",
+      "category": "fruits",
+      "descriptionEn": "High-value berry fruit grown under mulching in cool hill and protected zones.",
+      "descriptionTa": "குளிர்ந்த பகுதிகளில் சாகுபடி செய்யப்படும் மதிப்புமிக்க பழப்பயிர்."
+    }
+  ]
+}

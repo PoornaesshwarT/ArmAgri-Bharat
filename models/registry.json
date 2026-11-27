@@ -1,0 +1,527 @@
+{
+  "version": "3.0.0",
+  "timestamp": 1732540800000,
+  "totalCrops": 25,
+  "backbone": {
+    "modelId": "armagri_vision_v3_backbone",
+    "architecture": "MobileNetV3-Large Dual-Output (logits [1,9], embedding [1,1280])",
+    "path": "/models/armagri_vision_v2.onnx",
+    "inputSize": 224,
+    "sha256": "1d7fef852deafa9a76cbf98cf2618a2d42ed5981e90d2a9893ce9ad731e7f899"
+  },
+  "verifier": {
+    "modelId": "crop_verifier",
+    "name": "ArmAgri Crop Verifier",
+    "modelPath": "/models/heads/crop_verifier.bin",
+    "metaPath": "/models/heads/crop_verifier.json",
+    "fileSizeBytes": 133224,
+    "sha256": "07eb4e4579674296941118c7d823c80cf7e4ac862254d6767a2cc459d92cd911",
+    "tier": "VERIFIED",
+    "accuracy": "82.0%",
+    "classes": [
+      "rice",
+      "wheat",
+      "maize",
+      "sorghum",
+      "pigeon_pea",
+      "groundnut",
+      "soybean",
+      "sugarcane",
+      "cotton",
+      "tomato",
+      "potato",
+      "chilli",
+      "brinjal",
+      "cauliflower",
+      "radish",
+      "bell_pepper",
+      "okra",
+      "onion",
+      "mango",
+      "banana",
+      "apple",
+      "grape",
+      "citrus",
+      "coconut",
+      "strawberry",
+      "out_of_scope"
+    ]
+  },
+  "crops": {
+    "rice": {
+      "cropId": "rice",
+      "nameEn": "Rice (Paddy)",
+      "nameTa": "நெல்",
+      "category": "cereals",
+      "tier": "VERIFIED",
+      "hasModel": true,
+      "modelPath": "/models/heads/rice.bin",
+      "metaPath": "/models/heads/rice.json",
+      "fileSizeBytes": 20496,
+      "sha256": "9b92934c3ad168a7c5614b5488cc65c95adde4dffc977c6ffc70daa36f077562",
+      "metrics": {
+        "fieldAccuracy": "81.2%",
+        "fieldSamples": 68,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Verified offline diagnostic model.",
+      "statusMessageTa": "சரிபார்க்கப்பட்ட ஆஃப்லைன் நோயறிதல் மாதிரி."
+    },
+    "wheat": {
+      "cropId": "wheat",
+      "nameEn": "Wheat",
+      "nameTa": "கோதுமை",
+      "category": "cereals",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "maize": {
+      "cropId": "maize",
+      "nameEn": "Maize (Corn)",
+      "nameTa": "மக்காச்சோளம்",
+      "category": "cereals",
+      "tier": "BETA",
+      "hasModel": true,
+      "modelPath": "/models/heads/maize.bin",
+      "metaPath": "/models/heads/maize.json",
+      "fileSizeBytes": 25620,
+      "sha256": "330c98308af4c476ced86a570ed94a98a6bd92a373fc3d9a50fa10a5ecb338e1",
+      "metrics": {
+        "fieldAccuracy": "65.5%",
+        "fieldSamples": 26,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Beta evaluation model. Results require extension verification.",
+      "statusMessageTa": "பீட்டா சோதனை மாதிரி. முடிவுகளை அலுவலரிடம் சரிபார்க்கவும்."
+    },
+    "sorghum": {
+      "cropId": "sorghum",
+      "nameEn": "Sorghum (Jowar / Great Millet)",
+      "nameTa": "சோளம்",
+      "category": "millets",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "pigeon_pea": {
+      "cropId": "pigeon_pea",
+      "nameEn": "Pigeon Pea (Red Gram / Toor)",
+      "nameTa": "துவரை",
+      "category": "pulses",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "groundnut": {
+      "cropId": "groundnut",
+      "nameEn": "Groundnut (Peanut)",
+      "nameTa": "நிலக்கடலை",
+      "category": "oilseeds",
+      "tier": "BETA",
+      "hasModel": true,
+      "modelPath": "/models/heads/groundnut.bin",
+      "metaPath": "/models/heads/groundnut.json",
+      "fileSizeBytes": 25620,
+      "sha256": "812993337b4e19a751fee7ae74712c191dba9b17b1900728c05875f77539e682",
+      "metrics": {
+        "fieldAccuracy": "66.5%",
+        "fieldSamples": 28,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Beta evaluation model. Results require extension verification.",
+      "statusMessageTa": "பீட்டா சோதனை மாதிரி. முடிவுகளை அலுவலரிடம் சரிபார்க்கவும்."
+    },
+    "soybean": {
+      "cropId": "soybean",
+      "nameEn": "Soybean",
+      "nameTa": "சோயாபீன்",
+      "category": "oilseeds",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "sugarcane": {
+      "cropId": "sugarcane",
+      "nameEn": "Sugarcane",
+      "nameTa": "கரும்பு",
+      "category": "commercial",
+      "tier": "BETA",
+      "hasModel": true,
+      "modelPath": "/models/heads/sugarcane.bin",
+      "metaPath": "/models/heads/sugarcane.json",
+      "fileSizeBytes": 25620,
+      "sha256": "165b289d6dd8b1acfe8a7ce2abe2f87e2fc111e287f6f58a7b2ffb670fd77f4c",
+      "metrics": {
+        "fieldAccuracy": "68.0%",
+        "fieldSamples": 32,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Beta evaluation model. Results require extension verification.",
+      "statusMessageTa": "பீட்டா சோதனை மாதிரி. முடிவுகளை அலுவலரிடம் சரிபார்க்கவும்."
+    },
+    "cotton": {
+      "cropId": "cotton",
+      "nameEn": "Cotton",
+      "nameTa": "பருத்தி",
+      "category": "commercial",
+      "tier": "BETA",
+      "hasModel": true,
+      "modelPath": "/models/heads/cotton.bin",
+      "metaPath": "/models/heads/cotton.json",
+      "fileSizeBytes": 25620,
+      "sha256": "3fa3c5aa19334faaeb7a280827edc960e13a0eeedd699fe2a189a70982a3aae3",
+      "metrics": {
+        "fieldAccuracy": "64.0%",
+        "fieldSamples": 25,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Beta evaluation model. Results require extension verification.",
+      "statusMessageTa": "பீட்டா சோதனை மாதிரி. முடிவுகளை அலுவலரிடம் சரிபார்க்கவும்."
+    },
+    "tomato": {
+      "cropId": "tomato",
+      "nameEn": "Tomato",
+      "nameTa": "தக்காளி",
+      "category": "vegetables",
+      "tier": "VERIFIED",
+      "hasModel": true,
+      "modelPath": "/models/heads/tomato.bin",
+      "metaPath": "/models/heads/tomato.json",
+      "fileSizeBytes": 25620,
+      "sha256": "c7ce4acf980b09583b27ba6a7d8879ca899c85b2819dbaeb16055b003dbbffa4",
+      "metrics": {
+        "fieldAccuracy": "76.5%",
+        "fieldSamples": 102,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Verified offline diagnostic model.",
+      "statusMessageTa": "சரிபார்க்கப்பட்ட ஆஃப்லைன் நோயறிதல் மாதிரி."
+    },
+    "potato": {
+      "cropId": "potato",
+      "nameEn": "Potato",
+      "nameTa": "உருளைக்கிழங்கு",
+      "category": "vegetables",
+      "tier": "VERIFIED",
+      "hasModel": true,
+      "modelPath": "/models/heads/potato.bin",
+      "metaPath": "/models/heads/potato.json",
+      "fileSizeBytes": 20496,
+      "sha256": "aaa4ac7ee05b26d080eb256673a8c133f4d0cfe1c6974f37666e829d0c3fe646",
+      "metrics": {
+        "fieldAccuracy": "75.8%",
+        "fieldSamples": 66,
+        "measurementTag": "real"
+      },
+      "statusMessageEn": "Verified offline diagnostic model.",
+      "statusMessageTa": "சரிபார்க்கப்பட்ட ஆஃப்லைன் நோயறிதல் மாதிரி."
+    },
+    "chilli": {
+      "cropId": "chilli",
+      "nameEn": "Chilli (Hot Pepper)",
+      "nameTa": "மிளகாய்",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "brinjal": {
+      "cropId": "brinjal",
+      "nameEn": "Brinjal (Eggplant / Aubergine)",
+      "nameTa": "கத்தரி",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "cauliflower": {
+      "cropId": "cauliflower",
+      "nameEn": "Cauliflower",
+      "nameTa": "காலிஃபிளவர்",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "radish": {
+      "cropId": "radish",
+      "nameEn": "Radish",
+      "nameTa": "முள்ளங்கி",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "bell_pepper": {
+      "cropId": "bell_pepper",
+      "nameEn": "Bell Pepper (Capsicum / Sweet Pepper)",
+      "nameTa": "குடைமிளகாய்",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "okra": {
+      "cropId": "okra",
+      "nameEn": "Okra (Lady's Finger / Bhindi)",
+      "nameTa": "வெண்டை",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "onion": {
+      "cropId": "onion",
+      "nameEn": "Onion",
+      "nameTa": "வெங்காயம்",
+      "category": "vegetables",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "mango": {
+      "cropId": "mango",
+      "nameEn": "Mango",
+      "nameTa": "மாங்கனி",
+      "category": "fruits",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "banana": {
+      "cropId": "banana",
+      "nameEn": "Banana",
+      "nameTa": "வாழை",
+      "category": "fruits",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "apple": {
+      "cropId": "apple",
+      "nameEn": "Apple",
+      "nameTa": "ஆப்பிள்",
+      "category": "fruits",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "grape": {
+      "cropId": "grape",
+      "nameEn": "Grape",
+      "nameTa": "திராட்சை",
+      "category": "fruits",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "citrus": {
+      "cropId": "citrus",
+      "nameEn": "Citrus (Acid Lime / Lemon)",
+      "nameTa": "எலுமிச்சை",
+      "category": "fruits",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "coconut": {
+      "cropId": "coconut",
+      "nameEn": "Coconut",
+      "nameTa": "தென்னை",
+      "category": "plantation",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    },
+    "strawberry": {
+      "cropId": "strawberry",
+      "nameEn": "Strawberry",
+      "nameTa": "ஸ்ட்ராபெர்ரி",
+      "category": "fruits",
+      "tier": "ADVISORY",
+      "hasModel": false,
+      "modelPath": null,
+      "metaPath": null,
+      "fileSizeBytes": 0,
+      "sha256": null,
+      "metrics": {
+        "fieldAccuracy": "N/A",
+        "fieldSamples": 0,
+        "measurementTag": "TODO_MEASURE_ON_DEVICE"
+      },
+      "statusMessageEn": "AI disease diagnosis unavailable. Crop-specific knowledge base and expert referral active.",
+      "statusMessageTa": "இந்த பயிருக்கு நேரடி AI மாதிரி இல்லை. சரிபார்க்கப்பட்ட நோய் வழிகாட்டல்கள் மற்றும் நிபுணர் உதவி தயார்."
+    }
+  }
+}

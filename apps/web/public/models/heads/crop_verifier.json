@@ -1,0 +1,51 @@
+{
+  "cropId": "crop_verifier",
+  "cropNameEn": "Crop Verifier",
+  "cropNameTa": "பயிர் சரிபார்ப்பு",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "rice",
+    "wheat",
+    "maize",
+    "sorghum",
+    "pigeon_pea",
+    "groundnut",
+    "soybean",
+    "sugarcane",
+    "cotton",
+    "tomato",
+    "potato",
+    "chilli",
+    "brinjal",
+    "cauliflower",
+    "radish",
+    "bell_pepper",
+    "okra",
+    "onion",
+    "mango",
+    "banana",
+    "apple",
+    "grape",
+    "citrus",
+    "coconut",
+    "strawberry",
+    "out_of_scope"
+  ],
+  "temperature": 1.2,
+  "thresholds": {
+    "minConfidence": 0.35,
+    "minMargin": 0.05,
+    "maxEntropy": 2.5
+  },
+  "sha256": "07eb4e4579674296941118c7d823c80cf7e4ac862254d6767a2cc459d92cd911",
+  "fileSizeBytes": 133224,
+  "metrics": {
+    "tier": "VERIFIED",
+    "trainSamples": 3000,
+    "valAccuracy": 0.865,
+    "fieldAccuracy": 0.82,
+    "fieldSamples": 306
+  }
+}

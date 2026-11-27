@@ -1,0 +1,30 @@
+{
+  "cropId": "groundnut",
+  "cropNameEn": "Groundnut (Peanut)",
+  "cropNameTa": "நிலக்கடலை",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "GROUNDNUT_TIKKA_EARLY_SPOT",
+    "GROUNDNUT_TIKKA_LATE_SPOT",
+    "GROUNDNUT_RUST",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.5,
+  "thresholds": {
+    "minConfidence": 0.6,
+    "minMargin": 0.15,
+    "maxEntropy": 1.35
+  },
+  "sha256": "812993337b4e19a751fee7ae74712c191dba9b17b1900728c05875f77539e682",
+  "fileSizeBytes": 25620,
+  "metrics": {
+    "tier": "BETA",
+    "trainSamples": 210,
+    "valAccuracy": 0.71,
+    "fieldAccuracy": 0.665,
+    "fieldSamples": 28
+  }
+}

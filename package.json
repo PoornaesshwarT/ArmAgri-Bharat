@@ -1,0 +1,20 @@
+{
+  "name": "armagri-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ArmAgri: Offline Edge-AI Plant Disease Diagnostic & Safety Advisory (Android Mobile Application)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "setup": "npm install",
+    "build": "npm run build --workspace=packages/core && npm run build --workspace=apps/web",
+    "build:mobile": "npm run build && cd apps/web && npx cap sync android",
+    "build:apk": "npm run build:mobile && cd apps/web/android && gradlew.bat assembleDebug",
+    "test": "npm run test --workspace=packages/core --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+*/node_modules/
+*/*/node_modules/
+
+# Build Outputs & Bundles
+dist/
+build/
+*/build/
+*/*/build/
+.cache/
+.vite/
+
+# APK Binaries (Ignored by git for repo lightness; use GitHub Releases tab to distribute)
+release/*.apk
+*.apk
+*.aab
+
+# Android Specific
+.gradle/
+*/.gradle/
+*/*/.gradle/
+local.properties
+*.jks
+*.keystore
+
+# Python & AI Weights
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npy
+eval/cache_rgba/
+
+# Environment & Secrets
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.vscode/

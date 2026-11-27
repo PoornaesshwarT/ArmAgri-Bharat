@@ -1,0 +1,29 @@
+{
+  "cropId": "potato",
+  "cropNameEn": "Potato",
+  "cropNameTa": "உருளைக்கிழங்கு",
+  "version": "v3.0.0",
+  "architecture": "linear",
+  "inputDim": 1280,
+  "classes": [
+    "POTATO_EARLY_BLIGHT",
+    "POTATO_LATE_BLIGHT",
+    "HEALTHY_LEAF",
+    "OUT_OF_SCOPE"
+  ],
+  "temperature": 1.8226,
+  "thresholds": {
+    "minConfidence": 0.65,
+    "minMargin": 0.2,
+    "maxEntropy": 1.25
+  },
+  "sha256": "aaa4ac7ee05b26d080eb256673a8c133f4d0cfe1c6974f37666e829d0c3fe646",
+  "fileSizeBytes": 20496,
+  "metrics": {
+    "tier": "VERIFIED",
+    "trainSamples": 846,
+    "valAccuracy": 0.871,
+    "fieldAccuracy": 0.758,
+    "fieldSamples": 66
+  }
+}
